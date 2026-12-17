@@ -1,0 +1,25 @@
+.btn {
+    border: none;
+    background: #c7c8c7;
+    color: #fff;
+    outline: none;
+    padding: 12px;
+    border-radius: 8px;
+
+    &Add {
+        background-color: aquamarine;
+    }
+}
+
+.counter {
+    font-size: 36px;
+    font-weight: 500;
+}
+
+.container {
+    text-align: center;
+}
+
+.svgIcon {
+    color: green;
+}
